@@ -1,2 +1,2 @@
-[Prvi sprint - 5.8 - 11.8](https://github.com/lazars01/FitPlusPlus/wiki/Prvi-sprint)
+[Prvi sprint - 5.8 - 11.8](https://github.com/lazars01/FitPlusPlus/wiki/Prvi-sprint)  
 [Drugi sprint - 12.8 - 18.8](https://github.com/lazars01/FitPlusPlus/wiki/Drugi-sprint)
