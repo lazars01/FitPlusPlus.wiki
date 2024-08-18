@@ -6,4 +6,4 @@
 ### Urađeno u ovom sprintu:
 - Nikola Belaković: Implementiran Review mikroservis i  dodate njegove funkcionalnosti na frontend
 - Vasilije Todorović: Dodati rasporedi klijenata i trenera kao i funkcionalnosti nad njima
-- Lazar Stanojević: Implementirana registracija na frontendu i dodata autorizacija na ostale mikroservise
+- Lazar Stanojević: Implementirana registracija na frontendu
